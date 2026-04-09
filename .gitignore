@@ -1,0 +1,23 @@
+# ROS2
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.pyc
+
+# VSCode / IDE
+.vscode/
+.idea/
+
+# Vim
+*.swp
+*.swo
+*.swn
+*.sw*
+
+
+# OS
+.DS_Store
+
